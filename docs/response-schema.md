@@ -1,4 +1,4 @@
-# Suno API Response Schema
+# EvoLink AI Music API Response Schema
 
 ## Create Task Response
 
@@ -7,7 +7,7 @@
   "id": "task-unified-xxx-yyy",
   "object": "audio.generation.task",
   "created": 1774168248,
-  "model": "suno-v5-beta",
+  "model": "suno-v6-beta",
   "status": "pending",
   "progress": 0,
   "type": "audio",
@@ -30,7 +30,7 @@
   "id": "task-unified-xxx-yyy",
   "status": "completed",
   "progress": 100,
-  "model": "suno-v5-beta",
+  "model": "suno-v6-beta",
   "result_data": [
     {
       "result_id": "4fcc4507-xxxx-xxxx",

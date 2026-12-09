@@ -1,4 +1,4 @@
-# Suno API Error Handling
+# EvoLink AI Music API Error Handling
 
 | Error | Likely Cause | Fix |
 |---|---|---|

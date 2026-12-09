@@ -14,7 +14,7 @@ create_resp = requests.post(
     "https://api.evolink.ai/v1/audios/generations",
     headers=headers,
     json={
-        "model": "suno-v5-beta",
+        "model": "suno-v6-beta",
         "custom_mode": False,
         "instrumental": False,
         "prompt": "An uplifting electronic pop track with bright melodies"

@@ -15,7 +15,7 @@ create_resp = requests.post(
     "https://api.evolink.ai/v1/audios/generations",
     headers=headers,
     json={
-        "model": "suno-v5-beta",
+        "model": "suno-v6-beta",
         "custom_mode": False,
         "instrumental": False,
         "prompt": "A cheerful summer pop song about road trips and freedom",
