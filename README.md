@@ -15,7 +15,7 @@
 <p align="left">
   <a href="https://evolink.ai/ai-music-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api">View EvoLink AI Music API pricing</a> ·
   <a href="https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api">Get your API key</a> ·
-  <a href="https://docs.evolink.ai/en/api-manual/audio-series/suno/suno-music-generation?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api">Read EvoLink AI Music API docs</a>
+  <a href="https://evolink.ai/docs/en/api-manual/audio-series/evolink-ai-music/evolink-ai-music-generation?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api">Read EvoLink AI Music API docs</a>
 </p>
 
 ## EvoLink Quick Start
@@ -24,7 +24,7 @@ Use EvoLink AI Music API in one API call.
 
 <p align="center">
   <a href="https://evolink.ai/ai-music-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api"><strong>Model Page</strong></a> &nbsp;·&nbsp;
-  <a href="https://docs.evolink.ai/en/api-manual/audio-series/suno/suno-music-generation?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api"><strong>Docs</strong></a> &nbsp;·&nbsp;
+  <a href="https://evolink.ai/docs/en/api-manual/audio-series/evolink-ai-music/evolink-ai-music-generation?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api"><strong>Docs</strong></a> &nbsp;·&nbsp;
   <a href="https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api"><strong>API Key</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/EvoLinkAI/evolink-media-mcp"><strong>Media MCP</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/EvoLinkAI/awesome-ai-video-models-api-guide"><strong>Video Models</strong></a>
@@ -400,7 +400,7 @@ Yes. In custom mode, the `prompt` field can be used as lyrics input.
 
 - [EvoLink AI Music API Pricing](https://evolink.ai/ai-music-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api)
 - [Get your API key](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api)
-- [Read EvoLink AI Music API docs](https://docs.evolink.ai/en/api-manual/audio-series/suno/suno-music-generation?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api)
+- [Read EvoLink AI Music API docs](https://evolink.ai/docs/en/api-manual/audio-series/evolink-ai-music/evolink-ai-music-generation?utm_source=github&utm_medium=readme&utm_campaign=awesome-suno-api)
 
 ## License
 
