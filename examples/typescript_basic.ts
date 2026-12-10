@@ -5,7 +5,7 @@ const response = await fetch("https://api.evolink.ai/v1/audios/generations", {
     "Content-Type": "application/json"
   },
   body: JSON.stringify({
-    model: "suno-v4.5-beta",
+    model: "suno-v6-beta",
     custom_mode: true,
     instrumental: true,
     title: "City Lights",

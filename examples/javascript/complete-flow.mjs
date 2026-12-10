@@ -20,7 +20,7 @@ const task = await requestJson("https://api.evolink.ai/v1/audios/generations", {
     "Content-Type": "application/json"
   },
   body: JSON.stringify({
-    model: "suno-v5-beta",
+    model: "suno-v6-beta",
     custom_mode: false,
     instrumental: false,
     prompt: "A cheerful summer pop song about road trips and freedom"

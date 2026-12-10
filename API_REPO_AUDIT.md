@@ -1,8 +1,7 @@
 # API Repository Review
 
-Repo: `awesome-suno-api`
 Review date: 2026-06-14
-API family: Suno music generation
+API family: EvoLink AI Music generation
 Primary endpoint: `POST /v1/audios/generations`
 Review mode: API repo audit + fix
 
